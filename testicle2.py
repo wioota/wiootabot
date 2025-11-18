@@ -65,7 +65,7 @@ def ship_search(indices, shot_grid):
 
 
 def find_row(i):
-    return abs(i / 10) + 1
+    return abs(i // 10) + 1
 
 
 def up(i):
